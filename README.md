@@ -530,3 +530,4 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, [Stephen Akinyemi](https://github.com/appcypher) has waived all copyright and related or neighboring rights to this work.
+- [Memoria MCP](https://github.com/kolivritech/memoria-mcp) - Deterministic long-term memory and code intelligence MCP server for 15 AI coding clients (500/500 = 100.0% on LongMemEval in 12.9 ms, 0 LLM tokens). ([Portal](https://memoria.kolivri.com))
