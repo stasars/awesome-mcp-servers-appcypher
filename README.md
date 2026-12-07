@@ -404,6 +404,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
 <br />
+- <img src="https://cdn.simpleicons.org/brain/6366F1" height="14"/> [Memoreal](https://github.com/kolivritech/memoreal-mcp) - Deterministic long-term memory and 32 code intelligence MCP tools (symbol references, call trees, blast radius, dead code, diff risk) for Claude Code, Cursor, Windsurf, Codex, OpenCode, and VS Code.
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
 
